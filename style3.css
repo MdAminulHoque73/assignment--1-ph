@@ -1,0 +1,250 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* ========= COMMON CLASSES======= */
+.container {
+  width: 85%;
+}
+
+span {
+  color: #30B868;
+}
+
+.text-green {
+  color: #627382;
+}
+
+ul {
+  margin: 8px 0px 0px 0px;
+  list-style-type: none;
+}
+
+/* ========== BUTTON ======== */
+.btn {
+  padding: 0 20px;
+  height: 44px;
+  background-color: #30B868;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  inline: block;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.btn:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid #30B868;
+}
+
+.btn i {
+  font-size: 14px;
+}
+
+#think-section .btn {
+  width: auto;
+  display: inline-flex;
+}
+
+
+
+
+/* ======== NAV ======== */
+#nav {
+  margin: 20px 120px;
+  padding: 16px;
+  height: 92px;
+  background-color: #ffffff;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+
+#nav .logo {
+  height: 41px;
+  width: 51px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+}
+
+.menu a {
+  text-decoration: none;
+  /* margin-top: 15px; */
+  margin-left: 32px;
+  color: black;
+  line-height: normal;
+
+}
+
+/* ========= BANNER ======== */
+.banner-container {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.banner-image {
+  width: 100%;
+}
+
+.banner-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  gap: 16px;
+}
+
+.banner-container p {
+  font-size: 16px;
+}
+
+.early-access {
+  background-color: white;
+  color: #30B868;
+  border-radius: 25px;
+  padding: 8px 12px;
+}
+
+/* ======== BOX ======== */
+#box-container  {
+  width: 85%;
+  margin: 0 120px;
+}
+
+.box-heading {
+  margin: 50px 120px;
+  text-align: center;
+}
+
+.box-card {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  height: 300px;
+  width: 322px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  gap: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 4px #00000025;
+}
+
+.bg-color {
+  background-color: #f95555;
+  height: 60px;
+  width: 60px;
+  border-radius: 45px;
+}
+
+.card img {
+  height: 27px;
+  width: 29px;
+}
+
+/* ======= BRAIN ======== */
+#brain-section {
+  margin: 120px;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.brain-img {
+  height: 600px;
+  max-width: 600px;
+}
+
+.brain-content{
+  height: 397px;
+  width: 700px;
+  display:flex ;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40;
+  padding: 100px auto;
+
+
+  
+}
+
+/* ========= THINK ======== */
+#think-section {
+  background-color: #F7F6F2;
+  margin: 0 120px 70px;
+  text-align: center;
+  padding: 80px 0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ========= FOOTER ========== */
+.footer {
+  background: linear-gradient(180deg, #001a33, #000f1f);
+  color: #ffffff;
+  padding: 40px 0 20px;
+}
+
+.footer-container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left img {
+  height: 60px;
+  width: 139px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons a {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+}
+
+.footer hr {
+  width: 85%;
+  margin: 30px auto;
+  border: 0.5px solid rgba(255,255,255,0.2);
+}
+
+.footer p {
+  text-align: center;
+  font-size: 14px;
+}
